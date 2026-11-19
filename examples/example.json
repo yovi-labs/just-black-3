@@ -1,0 +1,6 @@
+{
+  "catalog": [
+    { "id": "desk", "label": "Standing desk", "stock": 12 },
+    { "id": "lamp", "label": "Reading lamp", "stock": 0 }
+  ]
+}

@@ -1,0 +1,5 @@
+.product-card {
+  display: grid;
+  gap: 1rem;
+  border: 1px solid #a461fc;
+}

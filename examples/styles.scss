@@ -1,0 +1,10 @@
+$accent: #a461fc;
+
+.product-card {
+  display: grid;
+  gap: 1rem;
+
+  &:hover {
+    border-color: $accent;
+  }
+}

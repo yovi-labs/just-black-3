@@ -1,0 +1,59 @@
+{
+  "name": "just-black-3",
+  "displayName": "Just Black 3",
+  "description": "A pure black VS Code theme with vibrant syntax highlighting, purple accents, and a clean development interface.",
+  "version": "1.0.0",
+  "publisher": "replace-with-publisher-id",
+  "author": {
+    "name": "Anas Masti"
+  },
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.96.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "pure black",
+    "dark theme",
+    "purple",
+    "neon",
+    "syntax highlighting"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yovi-labs/just-black-3.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yovi-labs/just-black-3/issues"
+  },
+  "homepage": "https://github.com/yovi-labs/just-black-3#readme",
+  "icon": "assets/icon.png",
+  "galleryBanner": {
+    "color": "#000000",
+    "theme": "dark"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Just Black 3",
+        "uiTheme": "vs-dark",
+        "path": "./themes/just-black-3-color-theme.json"
+      }
+    ]
+  },
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "package": "vsce package --no-dependencies --githubBranch main",
+    "vscode:prepublish": "npm run validate"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "4.1.1"
+  },
+  "overrides": {
+    "@vscode/vsce": {
+      "minimatch": "11.0.9"
+    }
+  }
+}

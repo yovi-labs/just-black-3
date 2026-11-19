@@ -1,0 +1,17 @@
+<main class="catalog">
+  <h1>Product catalog</h1>
+
+  @if (products.length > 0) {
+    @for (product of products; track product.id) {
+      <article class="product-card" [class.sold-out]="product.stock === 0">
+        <h2>{{ product.label }}</h2>
+        <p>Stock available: {{ product.stock }}</p>
+        <button type="button" (click)="selectProduct(product.id)">
+          View product
+        </button>
+      </article>
+    }
+  } @else {
+    <p>No products available.</p>
+  }
+</main>

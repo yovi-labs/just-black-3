@@ -1,0 +1,30 @@
+name: Package extension
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - run: npm run validate
+      - run: npm run package
+      - uses: actions/upload-artifact@v7
+        with:
+          name: just-black-3-vsix
+          path: '*.vsix'
+          if-no-files-found: error

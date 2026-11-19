@@ -1,0 +1,9 @@
+.github/**
+.vscode/**
+examples/**
+scripts/**
+assets/icon.svg
+vs-code-all-settings.json
+package-lock.json
+.gitignore
+*.vsix

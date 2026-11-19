@@ -1,0 +1,5 @@
+catalog:
+  - id: desk
+    label: "Standing desk"
+    stock: 12
+    available: true
